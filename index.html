@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Janu 🎉</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="particles"></div>
+    <canvas id="fireworks"></canvas>
+
+    <div class="main-container">
+      <h1>🎉 Happy Birthday to You Janu 🎂</h1>
+      <div class="subtitle">
+        Wishing you a magical day filled with love, joy & endless surprises 💖✨
+      </div>
+      <div class="name">💖 JANU 💖</div>
+
+      <div class="cake">
+        <div class="cake-emoji">🎂</div>
+      </div>
+    </div>
+
+    <button class="music-btn" onclick="playSong()">🎶 Play Song</button>
+    <button class="open-card-btn" onclick="openCard(); launchConfetti();">
+      💌 Open Wish
+    </button>
+
+    <div class="card" id="birthdayCard">
+      <h2>💖 Happy Birthday Dear Janu 💖</h2>
+      <p>
+        You will receive the sweetest blessing in your life 🌸<br />
+        May your day sparkle with joy, laughter, and magical surprises 🎁<br />
+        Shine bright like the star you are ⭐
+      </p>
+
+      <div class="slideshow-container">
+        <div class="slide active-slide">
+          <img src="j1.jpg" alt="Wish Image 1" />
+        </div>
+        <div class="slide">
+          <img src="j2.jpg" alt="Wish Image 2" />
+        </div>
+        <div class="slide">
+          <img src="j3.jpg" alt="Wish Image 3" />
+        </div>
+        <div class="slide">
+          <img src="j6.jpg" alt="Wish Image 3" />
+        </div>
+        <div class="slide">
+          <img src="j7.jpg" alt="Wish Image 3" />
+        </div>
+        <div class="slide">
+          <img src="j8.jpg" alt="Wish Image 3" />
+        </div>
+        <div class="slide">
+          <img src="j10.jpg" alt="Wish Image 3" />
+        </div>
+        <a class="prev" onclick="plusSlides(-1)">❮</a>
+        <a class="next" onclick="plusSlides(1)">❯</a>
+      </div>
+
+      <div class="dot-container">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+      </div>
+
+      <button class="close-btn" onclick="closeCard()">Close</button>
+    </div>
+
+    <div id="balloons"></div>
+    <div id="floating-photos"></div>
+
+    <div id="surpriseGift">
+      <div class="gift-emoji" onclick="openGift()">🎁</div>
+      <div class="wish-container">
+        <img
+          src="your-wish-image.jpg"
+          alt="Happy Birthday Wish"
+          class="wish-image"
+        />
+        <button class="close-wish-btn" onclick="closeGift()">❌ Close</button>
+      </div>
+    </div>
+
+    <audio id="birthdaySong" loop>
+      <source
+        src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
